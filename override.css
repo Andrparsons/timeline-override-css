@@ -1,8 +1,14 @@
-.tl-timemarker[data-id="zz-order-1"],
-.tl-timemarker[data-id="zz-order-2"],
-.tl-timemarker[data-id="zz-order-3"],
-.tl-timemarker[data-id="zz-order-4"],
-.tl-timemarker[data-id="zz-order-5"]
-{
+#zz-order-1-marker,
+#zz-order-2-marker,
+#zz-order-3-marker,
+#zz-order-4-marker,
+#zz-order-5-marker {
+  display: none !important;
+}
+#zz-order-1,
+#zz-order-2,
+#zz-order-3,
+#zz-order-4,
+#zz-order-5 {
   display: none !important;
 }
